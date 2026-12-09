@@ -235,6 +235,9 @@ figure { overflow: hidden; }
   padding: 60px 0 0;
 }
 
+/* Clear the fixed header at the top of the page */
+#equine { margin-top: var(--nav-h); }
+
 .section-header {
   display: flex;
   align-items: center;
